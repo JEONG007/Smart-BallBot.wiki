@@ -11,3 +11,5 @@ Object Detection
 [추가 데이터셋](https://github.com/huskyroboticsteam/Tennisball/tree/master/images)  
 
 [realsense 설치](https://doongdoongeee.tistory.com/99)
+
+[ros 설치](https://github.com/JEONG007/Smart-BallBot/wiki/ROS-:-Meloc-%EC%84%A4%EC%B9%98)
