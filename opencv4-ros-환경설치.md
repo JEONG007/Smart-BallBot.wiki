@@ -1,0 +1,9 @@
+[https://stackoverflow.com/questions/58978543/how-to-link-opencv-4-with-ros-cv-bridge](https://stackoverflow.com/questions/58978543/how-to-link-opencv-4-with-ros-cv-bridge)
+
+[https://www.coder.work/article/7348762](https://www.coder.work/article/7348762)
+
+[https://zhuanlan.zhihu.com/p/347455336](https://zhuanlan.zhihu.com/p/347455336)
+
+[https://www.cnblogs.com/Jessica-jie/p/6959309.html](https://www.cnblogs.com/Jessica-jie/p/6959309.html)
+
+[https://blog.csdn.net/weixin_43436587/article/details/107711866](https://blog.csdn.net/weixin_43436587/article/details/107711866)
