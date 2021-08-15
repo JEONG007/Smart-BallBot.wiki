@@ -1,3 +1,6 @@
+- 설치  
+https://www.pyimagesearch.com/2020/02/03/how-to-use-opencvs-dnn-module-with-nvidia-gpus-cuda-and-cudnn/
+-----
 [https://stackoverflow.com/questions/58978543/how-to-link-opencv-4-with-ros-cv-bridge](https://stackoverflow.com/questions/58978543/how-to-link-opencv-4-with-ros-cv-bridge)
 
 [https://www.coder.work/article/7348762](https://www.coder.work/article/7348762)
