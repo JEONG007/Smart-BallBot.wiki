@@ -13,4 +13,6 @@
 https://github.com/ros-perception/vision_opencv/issues/341  
 - python3 module.hpp  
 https://github.com/ros-perception/vision_opencv/issues/205
-
+-----
+- mish in function 'ReadDarknetFromCfgStream'  
+/home/piai/opencv/modules/dnn/src/darknet/darknet_io.cpp 수정
