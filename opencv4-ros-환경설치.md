@@ -7,3 +7,10 @@
 [https://www.cnblogs.com/Jessica-jie/p/6959309.html](https://www.cnblogs.com/Jessica-jie/p/6959309.html)
 
 [https://blog.csdn.net/weixin_43436587/article/details/107711866](https://blog.csdn.net/weixin_43436587/article/details/107711866)
+
+-----
+- Boost 관련 에러  
+https://github.com/ros-perception/vision_opencv/issues/341  
+- python3 module.hpp  
+https://github.com/ros-perception/vision_opencv/issues/205
+
